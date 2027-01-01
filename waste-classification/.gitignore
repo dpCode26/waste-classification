@@ -1,0 +1,9 @@
+
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+dataset/
+dataset-resized/
+real_world_waste_images/
+waste_processed_data.npz
